@@ -1,6 +1,7 @@
 ---
 layout: post
 title: 🚀 EB-NeRD Benchmark v2 brings faster scoring and smaller uploads
+date: 2026-12-28 12:00:00-0000
 inline: false
 ---
 
